@@ -1,0 +1,5 @@
+{
+  "llm_only": {"accuracy": 87.50, "f1": 86.57, "precision": 93.55, "recall": 80.56},
+  "f0_only":  {"accuracy": 71.53, "f1": 77.09, "precision": 64.49, "recall": 95.83},
+  "ensemble_and": {"accuracy": 87.50, "f1": 86.36, "precision": 95.00, "recall": 79.17}
+}
