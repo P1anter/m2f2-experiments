@@ -1,0 +1,5 @@
+{
+  "val_auc_best": 81.19,
+  "val_auc_baseline": 81.96,
+  "note": "Stage1 학습 기준 Val AUC 비교. 추론 미진행."
+}
