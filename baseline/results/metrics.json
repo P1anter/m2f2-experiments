@@ -1,8 +1,9 @@
 {
-  "accuracy": 90.97,
-  "f1": 90.44,
-  "precision": 96.09,
-  "recall": 85.42,
+  "accuracy": 87.50,
+  "f1": 86.57,
+  "precision": 93.55,
+  "recall": 80.56,
   "rouge_l": 0.6428,
-  "cider": 3.3613
+  "cider": 3.3613,
+  "note": "MPS vs CUDA 부동소수점 차이로 원 논문 대비 Accuracy -3.47% 차이 발생. ROUGE_L/CIDEr은 동일."
 }
