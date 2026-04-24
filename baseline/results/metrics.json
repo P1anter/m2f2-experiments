@@ -1,0 +1,8 @@
+{
+  "accuracy": 90.97,
+  "f1": 90.44,
+  "precision": 96.09,
+  "recall": 85.42,
+  "rouge_l": 0.6428,
+  "cider": 3.3613
+}
